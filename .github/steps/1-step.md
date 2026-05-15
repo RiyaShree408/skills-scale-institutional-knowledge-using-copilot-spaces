@@ -105,13 +105,31 @@ To get started, you need access to Copilot Spaces and a GitHub Copilot plan with
   > ![Static Badge](https://img.shields.io/badge/-Prompt-text?style=social&logo=github%20copilot)
   >
   > ```prompt
-  > Create an issue in the repository {{full_repo_name}} for a README for OctoAcme Project Management Docs
-  > that has links to all the docs in the docs folder.
-  > - The README should also contain a brief summary of the project management processes used by OctoAcme.
-  > - Make sure README, project management processes summary, and links are in the title of the issue.
-  > - Use the "Add Content to Project Management Process Docs" template.
-  >  - Which process document do you want to update? "<new document>"
-  >  - Fill in the other fields
+  > Create a new issue in this repository using the existing issue template "Add Content to Project Management Process Docs" for adding a new README document for the OctoAcme Project Management Docs.
+  >
+  > Use this issue title:
+  > README: project management processes summary and links for OctoAcme Project Management Docs
+  >
+  > Template field values:
+  > - Which process document do you want to update? <new document>
+  > - Summary of New Content: Create a new README for the OctoAcme Project Management Docs that links to all documents in the `docs/` folder and provides a brief summary of the project management processes used by OctoAcme.
+  > - Why is this update needed?: A README will make the documentation set easier to navigate and give readers a quick overview of the project management lifecycle, roles, and supporting process docs in one place.
+  > - Suggested Content (optional):
+  >   Include a short overview of OctoAcme project management processes such as:
+  >   - project management overview
+  >   - project initiation
+  >   - project planning
+  >   - execution and tracking
+  >   - risk management and communication
+  >   - release and deployment
+  >   - retrospective and continuous improvement
+  >   - roles and personas
+  >   Also include links to all docs in the `docs/` folder.
+  >
+  > Acceptance criteria:
+  > - README has a concise summary of the OctoAcme project management process docs
+  > - README includes links to all files in `docs/`
+  > - README improves navigation and discoverability of project management guidance
   > ```
 
 You can then add this issue to your repository by clicking the **Create** button.
